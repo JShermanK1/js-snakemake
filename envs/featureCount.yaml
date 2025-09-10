@@ -1,0 +1,9 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - libgcc-ng >= 12
+  - subread = 2.0.6
+
+

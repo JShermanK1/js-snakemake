@@ -1,0 +1,11 @@
+[package]
+name = "bamToTagalign"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+crossbeam-channel = "0.5.4"
+flate2 = {version = "1.0.22"}
+clap = "*"

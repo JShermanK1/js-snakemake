@@ -1,0 +1,12 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - openssl
+  - pkg-config
+  - rust-script
+  - c-compiler
+  - bowtie2 = 2.4.4
+  - rust
+

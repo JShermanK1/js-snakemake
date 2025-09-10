@@ -1,0 +1,3 @@
+conda_snakemake_env/*
+snakewrangler
+etc/*

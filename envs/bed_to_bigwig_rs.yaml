@@ -1,0 +1,14 @@
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - bedtools=2.30.0=h7d7f7ad_2
+  - openssl
+  - pkg-config
+  - rust-script
+  - ucsc-bedgraphtobigwig=377=ha8a8165_3
+  - c-compiler
+  - rust
+  - deeptools
+  
